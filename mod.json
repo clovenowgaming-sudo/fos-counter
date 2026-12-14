@@ -1,0 +1,26 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091",
+    "mac": "2.2091",
+    "ios": "2.2091"
+  },
+  "version": "v1.0.0",
+  "id": "fos-counter.gd",
+  "name": "Frame Window Counter (Auto)",
+  "developer": "vinz",
+  "description": "Rekam macro, lalu analisis otomatis frame-per-frame buat memperkirakan frame window tiap klik.",
+  "early-load": false,
+  "tags": [
+    "utility",
+    "customization"
+  ],
+  "dependencies": {
+    "geode.node-ids": ">=1.24.0-beta.1"
+  },
+  "links": {
+    "homepage": "https://github.com/hyper-5/frame-window-counter",
+    "source": "https://github.com/hyper-5/frame-window-counter"
+  }
+}
